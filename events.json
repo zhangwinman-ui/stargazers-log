@@ -1,0 +1,23 @@
+[
+  {
+    "repository": "microsoft/vscode",
+    "url": "https://github.com/microsoft/vscode",
+    "description": "A code editor with a large extension ecosystem.",
+    "starred_at": "2025-03-14",
+    "language": "TypeScript"
+  },
+  {
+    "repository": "facebook/react",
+    "url": "https://github.com/facebook/react",
+    "description": "A library for building user interfaces.",
+    "starred_at": "2025-02-02",
+    "language": "JavaScript"
+  },
+  {
+    "repository": "denoland/deno",
+    "url": "https://github.com/denoland/deno",
+    "description": "A runtime for JavaScript, TypeScript, and WebAssembly.",
+    "starred_at": "2024-12-19",
+    "language": "Rust"
+  }
+]
